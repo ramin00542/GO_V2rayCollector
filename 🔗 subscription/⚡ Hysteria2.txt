@@ -1,8 +1,7 @@
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@85.117.240.253:25043?insecure=1&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9&sni=b1636ft.us17.h1clayd.shop#🇩🇪
 hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1&sni=hy2k2p.local#🇺🇸
-hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@129.101.107.158:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=hysteria-gjrao4f1.concept7.ru#🇩🇪
 hysteria2://dongtaiwang.com@198.247.124.187:23456?sni=www.bing.com&insecure=1#🇺🇸
 hysteria2://656cbecc-762f-406d-ae0d-847dae18f67a@154.31.157.67:26003?sni=www.bing.com&alpn=h3&insecure=1#🇺🇸
-hysteria2://nDEKfD96Ue@144.34.238.191:43812?headerType=none&encryption=none&sni=us.777678.xyz#🇺🇸
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#🇬🇧
-hysteria2://https%3A%2F%2Fxship.best@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top#🇺🇸
+hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@129.101.107.158:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=hysteria-gjrao4f1.concept7.ru#🇩🇪
+hysteria2://nDEKfD96Ue@144.34.238.191:43812?headerType=none&encryption=none&sni=us.777678.xyz#🇺🇸
