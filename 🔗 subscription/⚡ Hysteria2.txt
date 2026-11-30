@@ -1,10 +1,8 @@
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?insecure=1&security=tls&sni=vpn-fr-001.fastervpn.world#🇫🇷
 hysteria2://8dOHZ13sx33R1%2FPQbhTK%2Fw%3D%3D@34.24.25.1:443?sni=bing.com&insecure=1#🇺🇸
-hysteria2://capadmae6e0190%3AmoJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8447?insecure=1&obfs=salamander&obfs-password=HVD1C0uyo38mMz8B&sni=vpn.local#🇳🇱
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#🇦🇪
-hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@192.142.55.228:10545?sni=res.d3x7.biz#🇳🇱
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?sni=127.0.0.1&insecure=1#🇦🇪
 hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a%3Anp2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@5.180.27.81:443?sni=n51.neproxy.net&alpn=h3#🇰🇿
+hysteria2://capadmae6e0190%3AmoJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8447?insecure=1&obfs=salamander&obfs-password=HVD1C0uyo38mMz8B&sni=vpn.local#🇳🇱
 hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@162.35.33.192:34473?sni=asb.arlozhang.qzz.io#🇺🇸
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@85.117.240.253:25043?insecure=1&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9&sni=b1636ft.us17.h1clayd.shop#🇩🇪
-hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1&sni=hy2k2p.local#🇺🇸
+hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@192.142.55.228:10545?sni=res.d3x7.biz#🇳🇱
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#🇦🇪
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?sni=127.0.0.1&insecure=1#🇦🇪
