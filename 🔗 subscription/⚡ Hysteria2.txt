@@ -1,8 +1,8 @@
-hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com:443?sni=13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com#🇸🇬
-hy2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com:443?insecure=1&sni=5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com#🇭🇰
 hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@64.32.13.230:443?sni=0a2298d1-tm3mo0-0-1rfon.los.hyhuawei.com#🇺🇸
-hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@194.113.235.224:443?sni=voronezh.autorazbor.org#🇷🇺
 hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@d63ec149-tmm5c0-twjnjx-1q9g2.sg7.hyhuawei.com:443?sni=d63ec149-tmm5c0-twjnjx-1q9g2.sg7.hyhuawei.com#🇸🇬
+hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@194.113.235.224:443?sni=voronezh.autorazbor.org#🇷🇺
+hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#🇱🇻
 hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@af0e0bfe-tmm5c0-tpv2b9-1o8ak.sg7.hyhuawei.com:443?insecure=1&sni=af0e0bfe-tmm5c0-tpv2b9-1o8ak.sg7.hyhuawei.com#🇸🇬
 hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@kz1.my-cdn.org:443/?sni=kz1.my-cdn.org#🇰🇿
-hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#🇱🇻
+hy2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com:443?insecure=1&sni=5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com#🇭🇰
+hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com:443?sni=13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com#🇸🇬

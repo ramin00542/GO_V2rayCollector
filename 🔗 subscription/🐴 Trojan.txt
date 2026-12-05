@@ -1,8 +1,10 @@
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#@Vip_Security
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#@Vip_Security
 trojan://82a1c880-a864-4966-9cdd-d606ef82a83b@sclass-01.catcat321.com:20123?sni=hk.catxstar.com#@Vip_Security
-trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@sopor-gpbs.amirkhanir20.workers.dev:443?path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&security=tls&insecure=0&host=sopor-gpbs.amirkhanir20.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sopor-gpbs.amirkhanir20.workers.dev#@Vip_Security
-trojan://DCB7JY5dsg6kY2C40SXPJ1TfWecECnjf@152.234.245.206:8443?type=tcp&insecure=0&security=tls&allowInsecure=0&fp=firefox&sni=flf.serverstats.ru&headerType=none&alpn=h2%2Chttp%2F1.1#@Vip_Security
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1#@Vip_Security
-trojan://Q7xholY8sXk4MDiAxxdmyE9N3QT06qLW@sevira.helpower.ir:31211?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=sevira.helpower.ir#@Vip_Security
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&sni=t21.emnode.top&allowInsecure=1#@Vip_Security
+trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@sopor-gpbs.amirkhanir20.workers.dev:443?path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&security=tls&insecure=0&host=sopor-gpbs.amirkhanir20.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sopor-gpbs.amirkhanir20.workers.dev#@Vip_Security
+trojan://Q7xholY8sXk4MDiAxxdmyE9N3QT06qLW@sevira.helpower.ir:31211?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=sevira.helpower.ir#@Vip_Security
+trojan://DCB7JY5dsg6kY2C40SXPJ1TfWecECnjf@152.234.245.206:8443?type=tcp&insecure=0&security=tls&allowInsecure=0&fp=firefox&sni=flf.serverstats.ru&headerType=none&alpn=h2%2Chttp%2F1.1#@Vip_Security
 trojan://6afxcfJDf8zYXY_ay7ZJLwtTKUr2WxQX@nd.cishosts.org:8443?insecure=0&headerType=none&security=tls&allowInsecure=0&sni=nd.cishosts.org&fp=qq&type=tcp&alpn=h2%2Chttp%2F1.1#@Vip_Security
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1#@Vip_Security
 trojan://9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy@153.52.153.2:2084?security=reality&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&fp=chrome&type=grpc&serviceName=grpc-health-check&sni=login.vk.com&sid=58c5b3ee013bdc8f#@Vip_Security
