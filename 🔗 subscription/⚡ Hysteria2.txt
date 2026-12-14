@@ -1,5 +1,2 @@
-hy2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?insecure=1&sni=oracle.fuxe-source.top#🇯🇵
-hysteria2://559d806f-8143-441f-b785-ae61898ce88b@83.141.80.16:443?sni=at-111-vzqz.new-wave-split.site&fp=firefox&alpn=h3#🇬🇧
-hysteria2://053f6a23-6f2e-4ed3-9d10-9b21a4654ba8@api.siltmeadow.top:54183/?sni=api.siltmeadow.top#🇺🇸
-hysteria2://559d806f-8143-441f-b785-ae61898ce88b@45.130.254.89:443?sni=nl-112-p9dt.new-wave-split.site&fp=firefox&alpn=h3#🇳🇱
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#🇺🇸
+hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:443?sni=208.123.119.252#🇺🇸
+hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:50211?sni=208.123.119.252#🇺🇸
