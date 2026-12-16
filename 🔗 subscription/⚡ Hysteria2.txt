@@ -1,4 +1,2 @@
 hysteria2://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.133.210.40:443?sni=hys25.aidating.am&fp=firefox&alpn=h3#🇳🇱
 hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@38.75.194.235:34433?sni=sync.lvregina.top#🇺🇸
-hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:50211?sni=208.123.119.252#🇺🇸
-hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:443?sni=208.123.119.252#🇺🇸

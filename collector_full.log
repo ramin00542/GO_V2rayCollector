@@ -4,7 +4,7 @@
 [[34mINF[0m] Created directory: 🗄️ daily_archive
 [[34mINF[0m] Created directory: 📦 all_configs
 [[34mINF[0m] All required directories created (with emoji)
-[[34mINF[0m] Loaded 84075 configs from cache
+[[34mINF[0m] Loaded 84142 configs from cache
 [[34mINF[0m] ✅ channels.csv found with 0 channels
 [[34mINF[0m] ✅ Sources.json found
 [[34mINF[0m] Scanning GitHub forks for subscription links...
@@ -12,14 +12,14 @@
 [[34mINF[0m] Starting to fetch 537 subscription sources
 [[33mWRN[0m] GitHub API rate limit reached, stopping fork scan
 [[34mINF[0m] Fetched 0 potential subscription URLs from forks
-[[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
+[[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 640 configs from subscription content
-[[35mDBG[0m] Extracted 366 configs from subscription content
 [[35mDBG[0m] Extracted 333 configs from subscription content
+[[35mDBG[0m] Extracted 366 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
 [[35mDBG[0m] Extracted 199 configs from subscription content
@@ -28,27 +28,27 @@
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 317 configs from subscription content
-[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 96 configs from subscription content
+[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 144 configs from subscription content
+[[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 482 configs from subscription content
-[[35mDBG[0m] Extracted 35562 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
+[[35mDBG[0m] Extracted 35562 configs from subscription content
 [[35mDBG[0m] Extracted 2466 configs from subscription content
 [[35mDBG[0m] Extracted 4764 configs from subscription content
-[[35mDBG[0m] Extracted 116 configs from subscription content
 [[35mDBG[0m] Extracted 23 configs from subscription content
+[[35mDBG[0m] Extracted 116 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 103 configs from subscription content
 [[35mDBG[0m] Extracted 19 configs from subscription content
-[[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 2746 configs from subscription content
+[[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 1323 configs from subscription content
 [[35mDBG[0m] Extracted 11 configs from subscription content
 [[35mDBG[0m] Extracted 237 configs from subscription content
@@ -84,10 +84,10 @@
 [[35mDBG[0m] Extracted 2 configs from subscription content
 [[35mDBG[0m] Extracted 317 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
-[[35mDBG[0m] Extracted 6032 configs from subscription content
-[[35mDBG[0m] Extracted 2432 configs from subscription content
+[[35mDBG[0m] Extracted 6011 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
+[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 1853 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
@@ -113,16 +113,16 @@
 [[35mDBG[0m] Extracted 19 configs from subscription content
 [[35mDBG[0m] Extracted 20 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
-[[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 30006 configs from subscription content
-[[35mDBG[0m] Extracted 531 configs from subscription content
+[[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
+[[35mDBG[0m] Extracted 531 configs from subscription content
 [[35mDBG[0m] Extracted 552 configs from subscription content
 [[35mDBG[0m] Extracted 6405 configs from subscription content
 [[35mDBG[0m] Extracted 242 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
-[[35mDBG[0m] Extracted 198 configs from subscription content
 [[35mDBG[0m] Extracted 7 configs from subscription content
+[[35mDBG[0m] Extracted 198 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 28 configs from subscription content
 [[35mDBG[0m] Extracted 3340 configs from subscription content
@@ -156,8 +156,8 @@
 [[35mDBG[0m] Extracted 705 configs from subscription content
 [[35mDBG[0m] Extracted 583 configs from subscription content
 [[35mDBG[0m] Extracted 176 configs from subscription content
-[[35mDBG[0m] Extracted 2905 configs from subscription content
 [[35mDBG[0m] Extracted 545 configs from subscription content
+[[35mDBG[0m] Extracted 2905 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 6 configs from subscription content
 [[35mDBG[0m] Extracted 55 configs from subscription content
@@ -173,9 +173,9 @@
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 326 configs from subscription content
 [[35mDBG[0m] Extracted 1367 configs from subscription content
-[[35mDBG[0m] Extracted 33186 configs from subscription content
 [[35mDBG[0m] Extracted 1369 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
+[[35mDBG[0m] Extracted 33186 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 98 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
@@ -191,7 +191,7 @@
 [[35mDBG[0m] Extracted 405 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
-[[35mDBG[0m] Extracted 368 configs from subscription content
+[[35mDBG[0m] Extracted 365 configs from subscription content
 [[35mDBG[0m] Extracted 4 configs from subscription content
 [[35mDBG[0m] Extracted 242 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
@@ -204,8 +204,8 @@
 [[35mDBG[0m] Extracted 483 configs from subscription content
 [[35mDBG[0m] Extracted 9034 configs from subscription content
 [[35mDBG[0m] Extracted 6396 configs from subscription content
-[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
+[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 197 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 3362 configs from subscription content
@@ -214,8 +214,8 @@
 [[35mDBG[0m] Extracted 1085 configs from subscription content
 [[35mDBG[0m] Extracted 3567 configs from subscription content
 [[35mDBG[0m] Extracted 1179 configs from subscription content
-[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 851 configs from subscription content
+[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 195 configs from subscription content
 [[35mDBG[0m] Extracted 69 configs from subscription content
@@ -249,7 +249,7 @@
 [[35mDBG[0m] Extracted 413 configs from subscription content
 [[35mDBG[0m] Extracted 71 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 541 configs from subscription content
+[[35mDBG[0m] Extracted 502 configs from subscription content
 [[35mDBG[0m] Extracted 86 configs from subscription content
 [[35mDBG[0m] Extracted 7 configs from subscription content
 [[35mDBG[0m] Extracted 1393 configs from subscription content
@@ -274,21 +274,21 @@
 [[35mDBG[0m] Extracted 1843 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
+[[35mDBG[0m] Extracted 35671 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
-[[35mDBG[0m] Extracted 35671 configs from subscription content
 [[35mDBG[0m] Extracted 15 configs from subscription content
 [[35mDBG[0m] Extracted 29 configs from subscription content
-[[35mDBG[0m] Extracted 3 configs from subscription content
 [[35mDBG[0m] Extracted 1329 configs from subscription content
+[[35mDBG[0m] Extracted 3 configs from subscription content
 [[35mDBG[0m] Extracted 351 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
-[[35mDBG[0m] Extracted 192 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
+[[35mDBG[0m] Extracted 192 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
+[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 114 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
@@ -297,8 +297,8 @@
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 33306 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 5699 configs from subscription content
+[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
@@ -312,8 +312,8 @@
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
-[[35mDBG[0m] Extracted 317 configs from subscription content
 [[35mDBG[0m] Extracted 1760 configs from subscription content
+[[35mDBG[0m] Extracted 317 configs from subscription content
 [[35mDBG[0m] Extracted 310 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
@@ -326,7 +326,7 @@
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 193 configs from subscription content
-[[35mDBG[0m] Extracted 819 configs from subscription content
+[[35mDBG[0m] Extracted 704 configs from subscription content
 [[35mDBG[0m] Extracted 312 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
@@ -342,8 +342,8 @@
 [[35mDBG[0m] Extracted 110 configs from subscription content
 [[35mDBG[0m] Extracted 419 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
+[[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 4206 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
@@ -352,7 +352,7 @@
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 107 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
-[[35mDBG[0m] Extracted 760 configs from subscription content
+[[35mDBG[0m] Extracted 732 configs from subscription content
 [[35mDBG[0m] Extracted 482 configs from subscription content
 [[35mDBG[0m] Extracted 258 configs from subscription content
 [[35mDBG[0m] Extracted 242 configs from subscription content
@@ -367,7 +367,7 @@
 [[35mDBG[0m] Extracted 4 configs from subscription content
 [[35mDBG[0m] Extracted 336 configs from subscription content
 [[35mDBG[0m] Extracted 6337 configs from subscription content
-[[35mDBG[0m] Extracted 632 configs from subscription content
+[[35mDBG[0m] Extracted 655 configs from subscription content
 [[35mDBG[0m] Extracted 1375 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
@@ -376,7 +376,7 @@
 [[35mDBG[0m] Extracted 2265 configs from subscription content
 [[35mDBG[0m] Extracted 8 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
-[[35mDBG[0m] Extracted 2690 configs from subscription content
+[[35mDBG[0m] Extracted 2726 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 107 configs from subscription content
@@ -393,7 +393,7 @@
 [[35mDBG[0m] Extracted 54 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
-[[35mDBG[0m] Extracted 2534 configs from subscription content
+[[35mDBG[0m] Extracted 2566 configs from subscription content
 [[35mDBG[0m] Extracted 3436 configs from subscription content
 [[35mDBG[0m] Extracted 24 configs from subscription content
 [[35mDBG[0m] Extracted 545 configs from subscription content
@@ -401,9 +401,9 @@
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 1186 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
+[[35mDBG[0m] Extracted 4502 configs from subscription content
 [[35mDBG[0m] Extracted 2 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
-[[35mDBG[0m] Extracted 4502 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 456 configs from subscription content
 [[35mDBG[0m] Extracted 740 configs from subscription content
@@ -432,7 +432,7 @@
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
-[[35mDBG[0m] Extracted 355 configs from subscription content
+[[35mDBG[0m] Extracted 354 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
@@ -452,9 +452,9 @@
 [[35mDBG[0m] Extracted 18 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 431 configs from subscription content
+[[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
-[[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 409 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
@@ -462,7 +462,7 @@
 [[35mDBG[0m] Extracted 1286 configs from subscription content
 [[35mDBG[0m] Extracted 491 configs from subscription content
 [[35mDBG[0m] Extracted 8 configs from subscription content
-[[35mDBG[0m] Extracted 227 configs from subscription content
+[[35mDBG[0m] Extracted 225 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
 [[35mDBG[0m] Extracted 242 configs from subscription content
@@ -472,8 +472,8 @@
 [[35mDBG[0m] Extracted 851 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
-[[35mDBG[0m] Extracted 2801 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
+[[35mDBG[0m] Extracted 2801 configs from subscription content
 [[35mDBG[0m] Extracted 16 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 1840 configs from subscription content
@@ -485,15 +485,15 @@
 [[35mDBG[0m] Extracted 555 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
-[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 3 configs from subscription content
+[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
-[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 0 configs from subscription content
+[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 1795 configs from subscription content
 [[35mDBG[0m] Extracted 1452 configs from subscription content
-[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 644 configs from subscription content
+[[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
 [[35mDBG[0m] Extracted 3557 configs from subscription content
 [[35mDBG[0m] Extracted 232 configs from subscription content
@@ -504,16 +504,16 @@
 [[35mDBG[0m] Extracted 1868 configs from subscription content
 [[35mDBG[0m] Extracted 545 configs from subscription content
 [[35mDBG[0m] Extracted 1 configs from subscription content
-[[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 3512 configs from subscription content
+[[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 6 configs from subscription content
 [[35mDBG[0m] Extracted 2269 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 8165 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
-[[35mDBG[0m] Extracted 3517 configs from subscription content
 [[35mDBG[0m] Extracted 483 configs from subscription content
+[[35mDBG[0m] Extracted 3517 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 35712 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
@@ -539,37 +539,36 @@
 [[35mDBG[0m] Extracted 555 configs from subscription content
 [[35mDBG[0m] Extracted 242 configs from subscription content
 [[35mDBG[0m] Extracted 2432 configs from subscription content
-[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
+[[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 880 configs from subscription content
 [[35mDBG[0m] Extracted 80 configs from subscription content
 [[35mDBG[0m] Extracted 681 configs from subscription content
 [[35mDBG[0m] Extracted 1920 configs from subscription content
-[[35mDBG[0m] Extracted 630 configs from subscription content
+[[35mDBG[0m] Extracted 637 configs from subscription content
 [[35mDBG[0m] Extracted 104 configs from subscription content
 [[35mDBG[0m] Extracted 148 configs from subscription content
 [[35mDBG[0m] Extracted 8289 configs from subscription content
 [[34mINF[0m] All fetching completed. Now processing cache...
-[[34mINF[0m] Pruned 129 configs older than 720h0m0s
-[[34mINF[0m] Pruned vless: kept 50000 (from 50509)
-[[35mDBG[0m] Written 1165 configs to 🔗 subscription/🕳️ VLess.txt
-[[35mDBG[0m] Written 149 configs to 🔗 subscription/🐍 Shadowsocks.txt
-[[35mDBG[0m] Written 161 configs to 🔗 subscription/📦 VMess.txt
-[[35mDBG[0m] Written 52 configs to 🔗 subscription/🐴 Trojan.txt
-[[35mDBG[0m] Written 4 configs to 🔗 subscription/⚡ Hysteria2.txt
-[[35mDBG[0m] Written 1 configs to 🔗 subscription/🔒 WireGuard.txt
+[[34mINF[0m] Pruned 83 configs older than 720h0m0s
+[[34mINF[0m] Pruned vless: kept 50000 (from 50154)
+[[35mDBG[0m] Written 663 configs to 🔗 subscription/🕳️ VLess.txt
+[[35mDBG[0m] Written 126 configs to 🔗 subscription/🐍 Shadowsocks.txt
+[[35mDBG[0m] Written 123 configs to 🔗 subscription/📦 VMess.txt
+[[35mDBG[0m] Written 40 configs to 🔗 subscription/🐴 Trojan.txt
+[[35mDBG[0m] Written 2 configs to 🔗 subscription/⚡ Hysteria2.txt
+[[34mINF[0m] Added 2 new configs to 📦 all_configs/🔗 subscription/🧦 SOCKS.txt
+[[34mINF[0m] Added 84114 new configs to 📦 all_configs/🔗 subscription/📄 all_protocols.txt
+[[34mINF[0m] Added 21 new configs to 📦 all_configs/🔗 subscription/🔄 SSR.txt
+[[31mERR[0m] Cannot open 📦 all_configs/🔗 subscription/🌐 HTTP / HTTPS.txt: open 📦 all_configs/🔗 subscription/🌐 HTTP / HTTPS.txt: no such file or directory
 [[34mINF[0m] Added 1 new configs to 📦 all_configs/🔗 subscription/☁️ Argo.txt
 [[34mINF[0m] Added 1 new configs to 📦 all_configs/🔗 subscription/🧩 Tuic.txt
-[[34mINF[0m] Added 84102 new configs to 📦 all_configs/🔗 subscription/📄 all_protocols.txt
-[[34mINF[0m] Added 2 new configs to 📦 all_configs/🔗 subscription/🧦 SOCKS.txt
-[[31mERR[0m] Cannot open 📦 all_configs/🔗 subscription/🌐 HTTP / HTTPS.txt: open 📦 all_configs/🔗 subscription/🌐 HTTP / HTTPS.txt: no such file or directory
-[[34mINF[0m] Added 21 new configs to 📦 all_configs/🔗 subscription/🔄 SSR.txt
-[[34mINF[0m] 📦 Running daily archive for 2026-12-15
+[[34mINF[0m] 📦 Running daily archive for 2026-12-16
 [[34mINF[0m] Cleared 📦 all_configs after archiving
-[[34mINF[0m] Archived 📦 all_configs to 🗄️ daily_archive/2026-12-15
+[[34mINF[0m] Archived 📦 all_configs to 🗄️ daily_archive/2026-12-16
 [[34mINF[0m] reports/links.md generated
 [[34mINF[0m] reports/collector_stats.md and reports/collector_stats.txt generated
 [[34mINF[0m] reports/sources_report.md generated (enhanced version)
-[[34mINF[0m] Stats: New=705, Dup=549438, Insecure=169697, Telegram=0, Subs=705, Total=84142
-[[34mINF[0m] ✅ Successfully collected 705 new configs
+[[34mINF[0m] Stats: New=249, Dup=549792, Insecure=169688, Telegram=0, Subs=249, Total=84154
+[[34mINF[0m] ✅ Successfully collected 249 new configs
 [[34mINF[0m] All Done!
