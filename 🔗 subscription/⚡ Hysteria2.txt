@@ -1,4 +1,4 @@
-hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@streamquay.top:54183?sni=streamquay.top#🇺🇸
+hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@189.74.114.175:54183?sni=streamquay.top#🇺🇸
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:3478?security=tls&insecure=0&sni=germanone.lahey.one#🇺🇸
 hysteria2://4em6pSwp8V1an8JsuUmK@161.33.40.150:8443?security=tls&insecure=0&sni=jp2v4.derekhuang.dpdns.org#🇯🇵
-hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@189.74.114.175:54183?sni=streamquay.top#🇺🇸
+hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@streamquay.top:54183?sni=streamquay.top#🇺🇸
