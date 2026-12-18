@@ -1,6 +1,6 @@
 hysteria2://LT6U9Fzh3yQQNslcVrAcDtnz@52.77.222.153:10000?sni=sg-transit-1.nebulacloud.win#🇮🇹
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?security=tls&insecure=0&sni=app.cdninkerov.ru#🇳🇱
 hysteria2://wWy7LbUXOkb6IOmtH2PhW4az@52.77.222.153:10000?sni=sg-transit-1.nebulacloud.win#🇩🇰
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?security=tls&insecure=0&sni=app.cdninkerov.ru#🇳🇱
 hysteria2://fuONZkOyTqFgecj0pfrlpP12@187.7.206.116:8444?sni=app.cdninkerov.ru#🇩🇪
 hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733?sni=qq.edgeo.site#🇩🇪
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:7272?sni=italyannkkk.lahey.one#🇮🇹
